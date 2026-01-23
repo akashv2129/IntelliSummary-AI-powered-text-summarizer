@@ -1,8 +1,7 @@
 streamlit
-langchain
-langchain-google-genai
 google-generativeai
-python-dotenv
 pypdf
+python-dotenv
 gtts
-requests
+
+
