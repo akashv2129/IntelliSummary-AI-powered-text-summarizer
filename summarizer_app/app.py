@@ -7,11 +7,12 @@ import os
 from dotenv import load_dotenv
 
 # ------------------ Load API Key ------------------
-load_dotenv()
+
 API_KEY = os.getenv("GOOGLE_API_KEY")
 
 if not API_KEY:
-    raise ValueError("GOOGLE_API_KEY not found.")
+    st.error("GOOGLE_API_KEY not found. Please add it to Streamlit Secrets.")
+    st.stop()
 
 genai.configure(api_key=API_KEY)
 
