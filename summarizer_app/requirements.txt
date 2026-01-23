@@ -1,7 +1,5 @@
 streamlit
 google-generativeai
-pypdf
 python-dotenv
+pypdf
 gtts
-
-
